@@ -1,0 +1,7 @@
+name,age,weight,height,hobby,fav_show,country=("Kimjongun","60","250","3","killing","Kju","North_Korea")
+print(name)
+print(age)
+print(weight)
+print(hobby)
+print(fav_show)
+print(country)
